@@ -1,4 +1,4 @@
-# Library Management System 📚
+# Library Loan System 📚
 
 Este é um sistema desenvolvido em **Java** para console que simula o gerenciamento de empréstimos de livros em uma biblioteca, aplicando conceitos fundamentais de Programação Orientada a Objetos (POO), composição entre classes, coleções e manipulação de datas.
 
